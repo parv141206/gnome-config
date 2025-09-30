@@ -1,0 +1,1313 @@
+[com/github/Ory0n/Resource_Monitor]
+diskdeviceslist=['dev /dev false false dev', 'efivarfs /sys/firmware/efi/efivars false false efivarfs', '/dev/nvme0n1p9 / false false /dev/nvme0n1p9', '/dev/nvme0n1p8 /boot false false /dev/nvme0n1p8']
+thermalcputemperaturedeviceslist=['coretemp: Core 8-false-/sys/class/hwmon/hwmon6/temp10_input', 'coretemp: Core 12-false-/sys/class/hwmon/hwmon6/temp14_input', 'coretemp: Core 16-false-/sys/class/hwmon/hwmon6/temp18_input', 'coretemp: Package id 0-false-/sys/class/hwmon/hwmon6/temp1_input', 'coretemp: Core 20-false-/sys/class/hwmon/hwmon6/temp22_input', 'coretemp: Core 24-false-/sys/class/hwmon/hwmon6/temp26_input', 'coretemp: Core 25-false-/sys/class/hwmon/hwmon6/temp27_input', 'coretemp: Core 26-false-/sys/class/hwmon/hwmon6/temp28_input', 'coretemp: Core 27-false-/sys/class/hwmon/hwmon6/temp29_input', 'coretemp: Core 0-false-/sys/class/hwmon/hwmon6/temp2_input', 'coretemp: Core 4-false-/sys/class/hwmon/hwmon6/temp6_input']
+
+[com/github/wwmm/easyeffects]
+last-loaded-output-preset='Equalizer'
+window-fullscreen=false
+window-height=0
+window-maximized=true
+window-width=0
+
+[com/github/wwmm/easyeffects/streaminputs]
+input-device='bluez_input.90:A0:BE:99:65:DB'
+
+[com/github/wwmm/easyeffects/streamoutputs]
+blocklist=@as []
+output-device='bluez_output.90_A0_BE_99_65_DB.1'
+plugins=@as []
+
+[com/github/wwmm/easyeffects/streamoutputs/equalizer/0]
+bypass=true
+
+[com/github/wwmm/easyeffects/streamoutputs/equalizer/0/rightchannel]
+band0-frequency=22.399999999999999
+band0-gain=0.0
+band0-mode='RLC (BT)'
+band0-mute=false
+band0-q=4.3600000000000003
+band0-slope='x1'
+band0-solo=false
+band0-type='Bell'
+band0-width=4.0
+band1-frequency=27.800000000000001
+band1-gain=0.0
+band1-mode='RLC (BT)'
+band1-mute=false
+band1-q=4.3600000000000003
+band1-slope='x1'
+band1-solo=false
+band1-type='Bell'
+band1-width=4.0
+band10-frequency=194.06
+band10-gain=0.0
+band10-mode='RLC (BT)'
+band10-mute=false
+band10-q=4.3600000000000003
+band10-slope='x1'
+band10-solo=false
+band10-type='Bell'
+band10-width=4.0
+band11-frequency=240.81
+band11-gain=0.0
+band11-mode='RLC (BT)'
+band11-mute=false
+band11-q=4.3600000000000003
+band11-slope='x1'
+band11-solo=false
+band11-type='Bell'
+band11-width=4.0
+band12-frequency=298.834
+band12-gain=0.0
+band12-mode='RLC (BT)'
+band12-mute=false
+band12-q=4.3600000000000003
+band12-slope='x1'
+band12-solo=false
+band12-type='Bell'
+band12-width=4.0
+band13-frequency=370.834
+band13-gain=0.0
+band13-mode='RLC (BT)'
+band13-mute=false
+band13-q=4.3600000000000003
+band13-slope='x1'
+band13-solo=false
+band13-type='Bell'
+band13-width=4.0
+band14-frequency=460.18200000000002
+band14-gain=0.0
+band14-mode='RLC (BT)'
+band14-mute=false
+band14-q=4.3600000000000003
+band14-slope='x1'
+band14-solo=false
+band14-type='Bell'
+band14-width=4.0
+band15-frequency=571.05700000000002
+band15-gain=0.0
+band15-mode='RLC (BT)'
+band15-mute=false
+band15-q=4.3600000000000003
+band15-slope='x1'
+band15-solo=false
+band15-type='Bell'
+band15-width=4.0
+band16-frequency=708.64700000000005
+band16-gain=0.0
+band16-mode='RLC (BT)'
+band16-mute=false
+band16-q=4.3600000000000003
+band16-slope='x1'
+band16-solo=false
+band16-type='Bell'
+band16-width=4.0
+band17-frequency=879.38699999999994
+band17-gain=0.0
+band17-mode='RLC (BT)'
+band17-mute=false
+band17-q=4.3600000000000003
+band17-slope='x1'
+band17-solo=false
+band17-type='Bell'
+band17-width=4.0
+band18-frequency=1091.26
+band18-gain=0.0
+band18-mode='RLC (BT)'
+band18-mute=false
+band18-q=4.3600000000000003
+band18-slope='x1'
+band18-solo=false
+band18-type='Bell'
+band18-width=4.0
+band19-frequency=1354.1900000000001
+band19-gain=0.0
+band19-mode='RLC (BT)'
+band19-mute=false
+band19-q=4.3600000000000003
+band19-slope='x1'
+band19-solo=false
+band19-type='Bell'
+band19-width=4.0
+band2-frequency=34.509999999999998
+band2-gain=0.0
+band2-mode='RLC (BT)'
+band2-mute=false
+band2-q=4.3600000000000003
+band2-slope='x1'
+band2-solo=false
+band2-type='Bell'
+band2-width=4.0
+band20-frequency=1680.47
+band20-gain=0.0
+band20-mode='RLC (BT)'
+band20-mute=false
+band20-q=4.3600000000000003
+band20-slope='x1'
+band20-solo=false
+band20-type='Bell'
+band20-width=4.0
+band21-frequency=2085.3499999999999
+band21-gain=0.0
+band21-mode='RLC (BT)'
+band21-mute=false
+band21-q=4.3600000000000003
+band21-slope='x1'
+band21-solo=false
+band21-type='Bell'
+band21-width=4.0
+band22-frequency=2587.79
+band22-gain=0.0
+band22-mode='RLC (BT)'
+band22-mute=false
+band22-q=4.3600000000000003
+band22-slope='x1'
+band22-solo=false
+band22-type='Bell'
+band22-width=4.0
+band23-frequency=3211.29
+band23-gain=0.0
+band23-mode='RLC (BT)'
+band23-mute=false
+band23-q=4.3600000000000003
+band23-slope='x1'
+band23-solo=false
+band23-type='Bell'
+band23-width=4.0
+band24-frequency=3985.0100000000002
+band24-gain=0.0
+band24-mode='RLC (BT)'
+band24-mute=false
+band24-q=4.3600000000000003
+band24-slope='x1'
+band24-solo=false
+band24-type='Bell'
+band24-width=4.0
+band25-frequency=4945.1499999999996
+band25-gain=0.0
+band25-mode='RLC (BT)'
+band25-mute=false
+band25-q=4.3600000000000003
+band25-slope='x1'
+band25-solo=false
+band25-type='Bell'
+band25-width=4.0
+band26-frequency=6136.6300000000001
+band26-gain=0.0
+band26-mode='RLC (BT)'
+band26-mute=false
+band26-q=4.3600000000000003
+band26-slope='x1'
+band26-solo=false
+band26-type='Bell'
+band26-width=4.0
+band27-frequency=7615.1700000000001
+band27-gain=0.0
+band27-mode='RLC (BT)'
+band27-mute=false
+band27-q=4.3600000000000003
+band27-slope='x1'
+band27-solo=false
+band27-type='Bell'
+band27-width=4.0
+band28-frequency=9449.9599999999991
+band28-gain=0.0
+band28-mode='RLC (BT)'
+band28-mute=false
+band28-q=4.3600000000000003
+band28-slope='x1'
+band28-solo=false
+band28-type='Bell'
+band28-width=4.0
+band29-frequency=11726.799999999999
+band29-gain=0.0
+band29-mode='RLC (BT)'
+band29-mute=false
+band29-q=4.3600000000000003
+band29-slope='x1'
+band29-solo=false
+band29-type='Bell'
+band29-width=4.0
+band3-frequency=42.82
+band3-gain=0.0
+band3-mode='RLC (BT)'
+band3-mute=false
+band3-q=4.3600000000000003
+band3-slope='x1'
+band3-solo=false
+band3-type='Bell'
+band3-width=4.0
+band30-frequency=14552.200000000001
+band30-gain=0.0
+band30-mode='RLC (BT)'
+band30-mute=false
+band30-q=4.3600000000000003
+band30-slope='x1'
+band30-solo=false
+band30-type='Bell'
+band30-width=4.0
+band31-frequency=18058.400000000001
+band31-gain=0.0
+band31-mode='RLC (BT)'
+band31-mute=false
+band31-q=4.3600000000000003
+band31-slope='x1'
+band31-solo=false
+band31-type='Bell'
+band31-width=4.0
+band4-frequency=53.140000000000001
+band4-gain=0.0
+band4-mode='RLC (BT)'
+band4-mute=false
+band4-q=4.3600000000000003
+band4-slope='x1'
+band4-solo=false
+band4-type='Bell'
+band4-width=4.0
+band5-frequency=65.950000000000003
+band5-gain=0.0
+band5-mode='RLC (BT)'
+band5-mute=false
+band5-q=4.3600000000000003
+band5-slope='x1'
+band5-solo=false
+band5-type='Bell'
+band5-width=4.0
+band6-frequency=81.829999999999998
+band6-gain=0.0
+band6-mode='RLC (BT)'
+band6-mute=false
+band6-q=4.3600000000000003
+band6-slope='x1'
+band6-solo=false
+band6-type='Bell'
+band6-width=4.0
+band7-frequency=101.55
+band7-gain=0.0
+band7-mode='RLC (BT)'
+band7-mute=false
+band7-q=4.3600000000000003
+band7-slope='x1'
+band7-solo=false
+band7-type='Bell'
+band7-width=4.0
+band8-frequency=126.0
+band8-gain=0.0
+band8-mode='RLC (BT)'
+band8-mute=false
+band8-q=4.3600000000000003
+band8-slope='x1'
+band8-solo=false
+band8-type='Bell'
+band8-width=4.0
+band9-frequency=156.38
+band9-gain=0.0
+band9-mode='RLC (BT)'
+band9-mute=false
+band9-q=4.3600000000000003
+band9-slope='x1'
+band9-solo=false
+band9-type='Bell'
+band9-width=4.0
+
+[com/github/wwmm/easyeffects/streamoutputs/equalizer/1/rightchannel]
+band0-frequency=22.399999999999999
+band0-gain=0.0
+band0-mode='RLC (BT)'
+band0-mute=false
+band0-q=4.3600000000000003
+band0-slope='x1'
+band0-solo=false
+band0-type='Bell'
+band0-width=4.0
+band1-frequency=27.800000000000001
+band1-gain=0.0
+band1-mode='RLC (BT)'
+band1-mute=false
+band1-q=4.3600000000000003
+band1-slope='x1'
+band1-solo=false
+band1-type='Bell'
+band1-width=4.0
+band10-frequency=194.06
+band10-gain=0.0
+band10-mode='RLC (BT)'
+band10-mute=false
+band10-q=4.3600000000000003
+band10-slope='x1'
+band10-solo=false
+band10-type='Bell'
+band10-width=4.0
+band11-frequency=240.81
+band11-gain=0.0
+band11-mode='RLC (BT)'
+band11-mute=false
+band11-q=4.3600000000000003
+band11-slope='x1'
+band11-solo=false
+band11-type='Bell'
+band11-width=4.0
+band12-frequency=298.834
+band12-gain=0.0
+band12-mode='RLC (BT)'
+band12-mute=false
+band12-q=4.3600000000000003
+band12-slope='x1'
+band12-solo=false
+band12-type='Bell'
+band12-width=4.0
+band13-frequency=370.834
+band13-gain=0.0
+band13-mode='RLC (BT)'
+band13-mute=false
+band13-q=4.3600000000000003
+band13-slope='x1'
+band13-solo=false
+band13-type='Bell'
+band13-width=4.0
+band14-frequency=460.18200000000002
+band14-gain=0.0
+band14-mode='RLC (BT)'
+band14-mute=false
+band14-q=4.3600000000000003
+band14-slope='x1'
+band14-solo=false
+band14-type='Bell'
+band14-width=4.0
+band15-frequency=571.05700000000002
+band15-gain=0.0
+band15-mode='RLC (BT)'
+band15-mute=false
+band15-q=4.3600000000000003
+band15-slope='x1'
+band15-solo=false
+band15-type='Bell'
+band15-width=4.0
+band16-frequency=708.64700000000005
+band16-gain=0.0
+band16-mode='RLC (BT)'
+band16-mute=false
+band16-q=4.3600000000000003
+band16-slope='x1'
+band16-solo=false
+band16-type='Bell'
+band16-width=4.0
+band17-frequency=879.38699999999994
+band17-gain=0.0
+band17-mode='RLC (BT)'
+band17-mute=false
+band17-q=4.3600000000000003
+band17-slope='x1'
+band17-solo=false
+band17-type='Bell'
+band17-width=4.0
+band18-frequency=1091.26
+band18-gain=0.0
+band18-mode='RLC (BT)'
+band18-mute=false
+band18-q=4.3600000000000003
+band18-slope='x1'
+band18-solo=false
+band18-type='Bell'
+band18-width=4.0
+band19-frequency=1354.1900000000001
+band19-gain=0.0
+band19-mode='RLC (BT)'
+band19-mute=false
+band19-q=4.3600000000000003
+band19-slope='x1'
+band19-solo=false
+band19-type='Bell'
+band19-width=4.0
+band2-frequency=34.509999999999998
+band2-gain=0.0
+band2-mode='RLC (BT)'
+band2-mute=false
+band2-q=4.3600000000000003
+band2-slope='x1'
+band2-solo=false
+band2-type='Bell'
+band2-width=4.0
+band20-frequency=1680.47
+band20-gain=0.0
+band20-mode='RLC (BT)'
+band20-mute=false
+band20-q=4.3600000000000003
+band20-slope='x1'
+band20-solo=false
+band20-type='Bell'
+band20-width=4.0
+band21-frequency=2085.3499999999999
+band21-gain=0.0
+band21-mode='RLC (BT)'
+band21-mute=false
+band21-q=4.3600000000000003
+band21-slope='x1'
+band21-solo=false
+band21-type='Bell'
+band21-width=4.0
+band22-frequency=2587.79
+band22-gain=0.0
+band22-mode='RLC (BT)'
+band22-mute=false
+band22-q=4.3600000000000003
+band22-slope='x1'
+band22-solo=false
+band22-type='Bell'
+band22-width=4.0
+band23-frequency=3211.29
+band23-gain=0.0
+band23-mode='RLC (BT)'
+band23-mute=false
+band23-q=4.3600000000000003
+band23-slope='x1'
+band23-solo=false
+band23-type='Bell'
+band23-width=4.0
+band24-frequency=3985.0100000000002
+band24-gain=0.0
+band24-mode='RLC (BT)'
+band24-mute=false
+band24-q=4.3600000000000003
+band24-slope='x1'
+band24-solo=false
+band24-type='Bell'
+band24-width=4.0
+band25-frequency=4945.1499999999996
+band25-gain=0.0
+band25-mode='RLC (BT)'
+band25-mute=false
+band25-q=4.3600000000000003
+band25-slope='x1'
+band25-solo=false
+band25-type='Bell'
+band25-width=4.0
+band26-frequency=6136.6300000000001
+band26-gain=0.0
+band26-mode='RLC (BT)'
+band26-mute=false
+band26-q=4.3600000000000003
+band26-slope='x1'
+band26-solo=false
+band26-type='Bell'
+band26-width=4.0
+band27-frequency=7615.1700000000001
+band27-gain=0.0
+band27-mode='RLC (BT)'
+band27-mute=false
+band27-q=4.3600000000000003
+band27-slope='x1'
+band27-solo=false
+band27-type='Bell'
+band27-width=4.0
+band28-frequency=9449.9599999999991
+band28-gain=0.0
+band28-mode='RLC (BT)'
+band28-mute=false
+band28-q=4.3600000000000003
+band28-slope='x1'
+band28-solo=false
+band28-type='Bell'
+band28-width=4.0
+band29-frequency=11726.799999999999
+band29-gain=0.0
+band29-mode='RLC (BT)'
+band29-mute=false
+band29-q=4.3600000000000003
+band29-slope='x1'
+band29-solo=false
+band29-type='Bell'
+band29-width=4.0
+band3-frequency=42.82
+band3-gain=0.0
+band3-mode='RLC (BT)'
+band3-mute=false
+band3-q=4.3600000000000003
+band3-slope='x1'
+band3-solo=false
+band3-type='Bell'
+band3-width=4.0
+band30-frequency=14552.200000000001
+band30-gain=0.0
+band30-mode='RLC (BT)'
+band30-mute=false
+band30-q=4.3600000000000003
+band30-slope='x1'
+band30-solo=false
+band30-type='Bell'
+band30-width=4.0
+band31-frequency=18058.400000000001
+band31-gain=0.0
+band31-mode='RLC (BT)'
+band31-mute=false
+band31-q=4.3600000000000003
+band31-slope='x1'
+band31-solo=false
+band31-type='Bell'
+band31-width=4.0
+band4-frequency=53.140000000000001
+band4-gain=0.0
+band4-mode='RLC (BT)'
+band4-mute=false
+band4-q=4.3600000000000003
+band4-slope='x1'
+band4-solo=false
+band4-type='Bell'
+band4-width=4.0
+band5-frequency=65.950000000000003
+band5-gain=0.0
+band5-mode='RLC (BT)'
+band5-mute=false
+band5-q=4.3600000000000003
+band5-slope='x1'
+band5-solo=false
+band5-type='Bell'
+band5-width=4.0
+band6-frequency=81.829999999999998
+band6-gain=0.0
+band6-mode='RLC (BT)'
+band6-mute=false
+band6-q=4.3600000000000003
+band6-slope='x1'
+band6-solo=false
+band6-type='Bell'
+band6-width=4.0
+band7-frequency=101.55
+band7-gain=0.0
+band7-mode='RLC (BT)'
+band7-mute=false
+band7-q=4.3600000000000003
+band7-slope='x1'
+band7-solo=false
+band7-type='Bell'
+band7-width=4.0
+band8-frequency=126.0
+band8-gain=0.0
+band8-mode='RLC (BT)'
+band8-mute=false
+band8-q=4.3600000000000003
+band8-slope='x1'
+band8-solo=false
+band8-type='Bell'
+band8-width=4.0
+band9-frequency=156.38
+band9-gain=0.0
+band9-mode='RLC (BT)'
+band9-mute=false
+band9-q=4.3600000000000003
+band9-slope='x1'
+band9-solo=false
+band9-type='Bell'
+band9-width=4.0
+
+[io/github/jeffshee/hanabi-extension]
+content-fit=0
+video-path='/home/parv/Pictures/sakuraaa.mp4'
+
+[org/gnome/Console]
+last-window-maximised=true
+last-window-size=(426, 294)
+
+[org/gnome/Extensions]
+window-height=200
+window-maximized=true
+window-width=360
+
+[org/gnome/GWeather4]
+temperature-unit='centigrade'
+
+[org/gnome/Music]
+window-maximized=true
+window-size=[1920, 952]
+
+[org/gnome/Snapshot]
+is-maximized=false
+window-height=640
+window-width=800
+
+[org/gnome/TextEditor]
+last-save-directory='file:///home/parv/projects/csrdigi'
+
+[org/gnome/Totem]
+active-plugins=['skipto', 'recent', 'movie-properties', 'autoload-subtitles', 'mpris', 'rotation', 'variable-rate', 'screenshot', 'save-file', 'open-directory', 'screensaver']
+subtitle-encoding='UTF-8'
+
+[org/gnome/Weather]
+locations=[<(uint32 2, <('Southern California Logistics Airport', 'KVCV', false, [(0.6038354359434176, -2.0487159612375643)], @a(dd) [])>)>]
+window-height=557
+window-maximized=false
+window-width=610
+
+[org/gnome/calculator]
+base=10
+button-mode='basic'
+number-format='automatic'
+refresh-interval=604800
+source-currency=''
+source-units='degree'
+target-currency=''
+target-units='radian'
+window-maximized=false
+window-size=(360, 616)
+
+[org/gnome/calendar]
+active-view='month'
+window-maximized=false
+window-size=(360, 600)
+
+[org/gnome/clocks]
+world-clocks=[{'location': <(uint32 2, <('Thousand Oaks', 'KCMA', true, [(0.59719349820849066, -2.0783962450988165)], [(0.59638879670356615, -2.074107290448258)])>)>}]
+
+[org/gnome/clocks/state/window]
+maximized=false
+panel-id='world'
+size=(870, 690)
+
+[org/gnome/control-center]
+last-panel='multitasking'
+window-state=(878, 538, true)
+
+[org/gnome/desktop/a11y/applications]
+screen-reader-enabled=false
+
+[org/gnome/desktop/app-folders]
+folder-children=['System', 'Utilities', 'YaST', 'Pardus']
+
+[org/gnome/desktop/app-folders/folders/Pardus]
+categories=['X-Pardus-Apps']
+name='X-Pardus-Apps.directory'
+translate=true
+
+[org/gnome/desktop/app-folders/folders/System]
+apps=['nm-connection-editor.desktop', 'org.gnome.baobab.desktop', 'org.gnome.DiskUtility.desktop', 'org.gnome.Logs.desktop', 'org.freedesktop.MalcontentControl.desktop', 'org.gnome.tweaks.desktop', 'org.gnome.SystemMonitor.desktop']
+name='X-GNOME-Shell-System.directory'
+translate=true
+
+[org/gnome/desktop/app-folders/folders/Utilities]
+apps=['org.gnome.Decibels.desktop', 'org.gnome.Connections.desktop', 'org.gnome.Evince.desktop', 'org.gnome.font-viewer.desktop', 'org.gnome.Loupe.desktop']
+name='X-GNOME-Shell-Utilities.directory'
+translate=true
+
+[org/gnome/desktop/app-folders/folders/YaST]
+categories=['X-SuSE-YaST']
+name='suse-yast.directory'
+translate=true
+
+[org/gnome/desktop/background]
+color-shading-type='solid'
+picture-options='zoom'
+picture-uri='file:///home/parv/.config/background'
+picture-uri-dark='file:///home/parv/.config/background'
+primary-color='#241f31'
+secondary-color='#000000'
+show-desktop-icons=false
+
+[org/gnome/desktop/break-reminders/eyesight]
+play-sound=true
+
+[org/gnome/desktop/break-reminders/movement]
+duration-seconds=uint32 300
+interval-seconds=uint32 1800
+play-sound=true
+
+[org/gnome/desktop/input-sources]
+sources=[('xkb', 'us')]
+xkb-options=['terminate:ctrl_alt_bksp']
+
+[org/gnome/desktop/interface]
+accent-color='teal'
+color-scheme='prefer-dark'
+cursor-blink=true
+cursor-blink-time=1000
+cursor-size=24
+cursor-theme='default'
+document-font-name='SF Pro Display 13'
+enable-animations=true
+font-antialiasing='grayscale'
+font-hinting='slight'
+font-name='Rubik,  11'
+gtk-theme='MyColloid-Purple-Dark-Dracula'
+icon-theme='WhiteSur-dark'
+monospace-font-name='SF Pro Display 12'
+scaling-factor=uint32 1
+show-battery-percentage=true
+text-scaling-factor=1.0
+toolbar-style='text'
+
+[org/gnome/desktop/notifications]
+application-children=['org-gnome-software', 'org-gnome-console', 'gnome-power-panel', 'org-gnome-extensions', 'org-gnome-nautilus', 'io-github-seadve-kooha', 'discord', 'com-discordapp-discord', 'org-kde-drkonqi', 'brave-browser', 'cursor', 'vesktop']
+show-banners=true
+
+[org/gnome/desktop/notifications/application/brave-browser]
+application-id='brave-browser.desktop'
+
+[org/gnome/desktop/notifications/application/com-discordapp-discord]
+application-id='com.discordapp.Discord.desktop'
+
+[org/gnome/desktop/notifications/application/cursor]
+application-id='cursor.desktop'
+
+[org/gnome/desktop/notifications/application/discord]
+application-id='discord.desktop'
+
+[org/gnome/desktop/notifications/application/gnome-power-panel]
+application-id='gnome-power-panel.desktop'
+
+[org/gnome/desktop/notifications/application/io-github-seadve-kooha]
+application-id='io.github.seadve.Kooha.desktop'
+
+[org/gnome/desktop/notifications/application/org-gnome-console]
+application-id='org.gnome.Console.desktop'
+
+[org/gnome/desktop/notifications/application/org-gnome-extensions]
+application-id='org.gnome.Extensions.desktop'
+
+[org/gnome/desktop/notifications/application/org-gnome-nautilus]
+application-id='org.gnome.Nautilus.desktop'
+
+[org/gnome/desktop/notifications/application/org-gnome-software]
+application-id='org.gnome.Software.desktop'
+
+[org/gnome/desktop/notifications/application/org-kde-drkonqi]
+application-id='org.kde.drkonqi.desktop'
+
+[org/gnome/desktop/notifications/application/vesktop]
+application-id='vesktop.desktop'
+
+[org/gnome/desktop/peripherals/keyboard]
+numlock-state=true
+
+[org/gnome/desktop/peripherals/mouse]
+accel-profile='flat'
+speed=0.0
+
+[org/gnome/desktop/peripherals/touchpad]
+two-finger-scrolling-enabled=true
+
+[org/gnome/desktop/screensaver]
+color-shading-type='solid'
+picture-options='zoom'
+picture-uri='file:///usr/share/backgrounds/gnome/blobs-l.svg'
+primary-color='#241f31'
+secondary-color='#000000'
+
+[org/gnome/desktop/search-providers]
+sort-order=['org.gnome.Settings.desktop', 'org.gnome.Contacts.desktop', 'org.gnome.Nautilus.desktop']
+
+[org/gnome/desktop/sound]
+theme-name='freedesktop'
+
+[org/gnome/desktop/wm/keybindings]
+close=['<Super>c']
+minimize=['<Super>a']
+
+[org/gnome/desktop/wm/preferences]
+action-double-click-titlebar='toggle-maximize'
+action-middle-click-titlebar='none'
+action-right-click-titlebar='menu'
+button-layout='close,minimize,maximize:'
+focus-mode='click'
+num-workspaces=1
+theme='WhiteSur-dark-orange'
+titlebar-font='SF Pro Display 13'
+
+[org/gnome/epiphany]
+ask-for-default=false
+default-search-engine='DuckDuckGo'
+search-engine-providers=[{'url': <'https://www.bing.com/search?q=%s'>, 'bang': <'!b'>, 'name': <'Bing'>}, {'url': <'https://duckduckgo.com/?q=%s&t=epiphany&kd=-1'>, 'bang': <'!ddg'>, 'name': <'DuckDuckGo'>}, {'url': <'https://www.google.com/search?q=%s'>, 'bang': <'!g'>, 'name': <'Google'>}]
+
+[org/gnome/epiphany/state]
+is-maximized=true
+window-size=(1920, 1004)
+
+[org/gnome/epiphany/web]
+default-zoom-level=1.0
+
+[org/gnome/evince]
+pictures-directory=@ms 'file:///home/parv/Documents/editing'
+
+[org/gnome/evince/default]
+continuous=true
+dual-page=false
+dual-page-odd-left=true
+enable-spellchecking=true
+fullscreen=false
+inverted-colors=false
+show-sidebar=true
+sidebar-page='thumbnails'
+sidebar-size=153
+sizing-mode='free'
+window-ratio=(1.5400118851298923, 0.72828797994192729)
+zoom=0.53518860591444239
+
+[org/gnome/evolution-data-server]
+migrated=true
+
+[org/gnome/gnome-system-monitor]
+current-tab='resources'
+maximized=false
+resources-cpu-expanded=true
+show-dependencies=false
+show-whose-processes='user'
+window-height=720
+window-width=800
+
+[org/gnome/gnome-system-monitor/proctree]
+col-26-visible=false
+col-26-width=0
+columns-order=[0, 12, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+sort-col=15
+sort-order=1
+
+[org/gnome/maps]
+last-viewed-location=[-69.735381535483185, 16.429943548406243]
+map-type='MapsVectorSource'
+transportation-type='pedestrian'
+window-maximized=true
+zoom-level=10
+
+[org/gnome/mutter]
+dynamic-workspaces=true
+experimental-features=['scale-monitor-framebuffer']
+
+[org/gnome/nautilus/icon-view]
+default-zoom-level='small'
+
+[org/gnome/nautilus/list-view]
+default-zoom-level='large'
+
+[org/gnome/nautilus/preferences]
+default-folder-viewer='list-view'
+migrated-gtk-settings=true
+search-filter-time-type='last_modified'
+
+[org/gnome/nautilus/window-state]
+initial-size=(1024, 606)
+initial-size-file-chooser=(890, 550)
+maximized=false
+
+[org/gnome/portal/filechooser/brave-agimnkijcaahngcdmfeangaknmldooml-Default]
+last-folder-path='/home/parv/Downloads'
+
+[org/gnome/portal/filechooser/brave-browser]
+last-folder-path='/home/parv/college/df'
+
+[org/gnome/portal/filechooser/brave-cinhimbnkkaeohfgghhklpknlkffjgod-Default]
+last-folder-path='/home/parv/Downloads/Docs/Marksheets'
+
+[org/gnome/portal/filechooser/brave-hnpfjngllnobngcgfapefoaidbinmjnm-Default]
+last-folder-path='/home/parv/college/df'
+
+[org/gnome/portal/filechooser/code]
+last-folder-path='/home/parv/projects/Website-Bilder'
+
+[org/gnome/portal/filechooser/com.discordapp.Discord]
+last-folder-path='/home/parv/Documents'
+
+[org/gnome/portal/filechooser/cursor]
+last-folder-path='/home/parv/college/ds'
+
+[org/gnome/portal/filechooser/discord]
+last-folder-path='/home/parv/Downloads'
+
+[org/gnome/portal/filechooser/github-desktop]
+last-folder-path='/home/parv/projects/sih25/frontend'
+
+[org/gnome/portal/filechooser/obsidian]
+last-folder-path='/home/parv/Documents'
+
+[org/gnome/portal/filechooser/org.gnome.Nautilus]
+last-folder-path='/home/parv/Downloads/Docs/s'
+
+[org/gnome/portal/filechooser/org.gnome.Settings]
+last-folder-path='/home/parv/Pictures'
+
+[org/gnome/portal/filechooser/org.gnome.TextEditor]
+last-folder-path='/home/parv/projects/csrdigi'
+
+[org/gnome/settings-daemon/plugins/color]
+night-light-enabled=true
+night-light-schedule-automatic=false
+night-light-temperature=uint32 4700
+
+[org/gnome/settings-daemon/plugins/media-keys]
+custom-keybindings=['/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom1/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom2/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom3/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom4/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom5/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom6/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom7/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom8/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom9/']
+home=['<Super>e']
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0]
+binding='<Super>e'
+command='nautilus'
+name='Files'
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom1]
+binding='<Super>1'
+command='wmctrl -s 0'
+name='Workspace 1'
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom2]
+binding='<Super>2'
+command='wmctrl -s 1'
+name='Workspace 2'
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom3]
+binding='<Super>3'
+command='wmctrl -s 2'
+name='Workspace 3'
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom4]
+binding='<Super>4'
+command='wmctrl -s 3'
+name='Workspace 4'
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom5]
+binding='<Super>5'
+command='wmctrl -s 4'
+name='Workspace 5'
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom6]
+binding='<Super>6'
+command='wmctrl -s 5'
+name='Workspace 6'
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom7]
+binding='<Super>7'
+command='wmctrl -s 6'
+name='Workspace 7'
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom8]
+binding='<Super>8'
+command='wmctrl -s 7'
+name='Workspace 8'
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom9]
+binding='<Super>9'
+command='wmctrl -s 8'
+name='Workspace 9'
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom_left]
+binding='<Super><Shift>Left'
+command='wmctrl -o -1,0'
+name='Workspace Left'
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom_right]
+binding='<Super><Shift>Right'
+command='wmctrl -o +1,0'
+name='Workspace Right'
+
+[org/gnome/shell]
+command-history=['r']
+disable-user-extensions=false
+disabled-extensions=['dash-to-panel@jderose9.github.com', 'dash-to-dock@micxgx.gmail.com', 'native-window-placement@gnome-shell-extensions.gcampax.github.com', 'drive-menu@gnome-shell-extensions.gcampax.github.com', 'burn-my-windows@schneegans.github.com', 'hanabi-extension@jeffshee.github.io', 'wiggle@mechtifs', 'search-light@icedman.github.com', 'Rounded_Corners@lennart-k', 'freon@UshakovVasilii_Github.yahoo.com', 'monitor@astraext.github.io', 'apps-menu@gnome-shell-extensions.gcampax.github.com', 'places-menu@gnome-shell-extensions.gcampax.github.com', 'system-monitor@gnome-shell-extensions.gcampax.github.com', 'window-list@gnome-shell-extensions.gcampax.github.com', 'windowsNavigator@gnome-shell-extensions.gcampax.github.com', 'workspace-indicator@gnome-shell-extensions.gcampax.github.com', 'launch-new-instance@gnome-shell-extensions.gcampax.github.com', 'compiz-windows-effect@hermes83.github.com', 'unite@hardpixel.eu', 'custom-window-controls@icedman.github.com', 'blur-my-shell@aunetx', 'openbar@neuromorph', 'gnome-ui-tune@itstime.tech']
+enabled-extensions=['panel-osd@berend.de.schouwer.gmail.com', 'dash-to-plank@hardpixel.eu', 'wobbly-windows@mecheye.net', 'user-theme@gnome-shell-extensions.gcampax.github.com', 'rounded-window-corners@yilozt', 'caffeine@patapon.info', 'quick-settings-tweaks@qwreey', 'rounded-window-corners@fxgn', 'compiz-alike-magic-lamp-effect@hermes83.github.com', 'Resource_Monitor@Ory0n', 'status-icons@gnome-shell-extensions.gcampax.github.com', 'logomenu@aryan_k', 'just-perfection-desktop@just-perfection', 'dash2dock-lite@icedman.github.com']
+favorite-apps=['org.gnome.Calendar.desktop', 'org.gnome.Nautilus.desktop', 'org.gnome.Software.desktop', 'org.gnome.TextEditor.desktop', 'org.gnome.Calculator.desktop', 'kitty.desktop', 'brave-browser.desktop', 'github-desktop.desktop', 'org.gnome.Music.desktop', 'brave-cinhimbnkkaeohfgghhklpknlkffjgod-Default.desktop', 'org.gnome.Extensions.desktop', 'org.gnome.SystemMonitor.desktop', 'brave-hnpfjngllnobngcgfapefoaidbinmjnm-Default.desktop', 'zen.desktop', 'code.desktop', 'brave-agimnkijcaahngcdmfeangaknmldooml-Default.desktop', 'obsidian.desktop', 'com.discordapp.Discord.desktop', 'ganache-ui.desktop', 'logisim-evolution.desktop', 'org.telegram.desktop.desktop', 'evolve.desktop', 'postman.desktop', 'cursor.desktop', 'notion.desktop']
+last-selected-power-profile='performance'
+welcome-dialog-last-shown-version='48.3'
+
+[org/gnome/shell/extensions/Logo-menu]
+menu-button-icon-image=0
+symbolic-icon=true
+use-custom-icon=false
+
+[org/gnome/shell/extensions/astra-monitor]
+experimental-features='[]'
+gpu-indicators-order='["icon","activity bar","activity graph","activity percentage","memory bar","memory graph","memory percentage","memory value"]'
+headers-height=0
+headers-height-override=0
+memory-indicators-order='["icon","bar","graph","percentage","value","free"]'
+monitors-order='["processor","gpu","memory","storage","network","sensors"]'
+network-indicators-order='["icon","IO bar","IO graph","IO speed"]'
+processor-indicators-order='["icon","bar","graph","percentage","frequency"]'
+processor-menu-gpu-color=''
+profiles='{"default":{"panel-margin-left":0,"sensors-header-tooltip-sensor2-digits":-1,"memory-update":3,"gpu-header-memory-graph-color1":"rgba(29,172,214,1.0)","panel-box":"right","memory-header-show":true,"network-header-tooltip-io":true,"processor-header-bars-color2":"rgba(214,29,29,1.0)","processor-header-icon-size":18,"storage-source-storage-io":"auto","sensors-header-tooltip-sensor4-name":"","storage-header-icon-color":"","network-source-public-ipv4":"https://api.ipify.org","storage-header-io-graph-color2":"rgba(214,29,29,1.0)","storage-header-io":false,"processor-menu-top-processes-percentage-core":true,"sensors-header-sensor1":"\\"\\"","processor-header-graph":true,"storage-header-graph-width":30,"network-header-bars":false,"processor-source-load-avg":"auto","network-menu-arrow-color1":"rgba(29,172,214,1.0)","network-source-top-processes":"auto","gpu-header-icon":true,"processor-menu-graph-breakdown":true,"storage-ignored":"\\"[]\\"","sensors-header-icon-custom":"","sensors-header-sensor2":"\\"\\"","network-header-icon-alert-color":"rgba(235, 64, 52, 1)","memory-header-tooltip-free":false,"storage-header-io-figures":2,"network-menu-arrow-color2":"rgba(214,29,29,1.0)","sensors-header-tooltip-sensor3-name":"","network-source-public-ipv6":"https://api6.ipify.org","monitors-order":"\\"\\"","network-header-graph":true,"network-indicators-order":"\\"\\"","memory-header-percentage":false,"gpu-data":"\\"\\"","storage-header-bars":true,"processor-header-tooltip":true,"memory-menu-swap-color":"rgba(29,172,214,1.0)","storage-io-unit":"kB/s","memory-header-graph-width":30,"processor-header-graph-color1":"rgba(29,172,214,1.0)","sensors-header-tooltip-sensor5-digits":-1,"gpu-header-icon-custom":"","gpu-header-icon-size":18,"panel-margin-right":0,"processor-header-frequency":false,"processor-header-graph-breakdown":true,"sensors-header-tooltip-sensor3-digits":-1,"processor-source-cpu-usage":"auto","memory-header-value-figures":3,"compact-mode":false,"processor-header-frequency-mode":"average","panel-box-order":0,"compact-mode-compact-icon-custom":"","network-header-graph-width":30,"gpu-header-tooltip":true,"sensors-header-icon":true,"gpu-header-activity-percentage-icon-alert-threshold":0,"sensors-header-sensor2-digits":-1,"processor-header-graph-color2":"rgba(214,29,29,1.0)","sensors-header-icon-alert-color":"rgba(235, 64, 52, 1)","sensors-update":3,"gpu-header-tooltip-memory-value":true,"processor-header-bars":false,"gpu-header-tooltip-memory-percentage":true,"gpu-header-memory-bar-color1":"rgba(29,172,214,1.0)","sensors-header-tooltip-sensor1":"\\"\\"","sensors-header-tooltip-sensor1-digits":-1,"storage-header-free-figures":3,"processor-header-percentage-core":false,"sensors-header-tooltip-sensor2-name":"","network-source-network-io":"auto","memory-header-bars":true,"processor-header-percentage":false,"processor-header-frequency-figures":3,"storage-header-io-threshold":0,"memory-header-graph-color1":"rgba(29,172,214,1.0)","compact-mode-activation":"both","storage-header-icon-size":18,"sensors-header-tooltip-sensor1-name":"","sensors-header-icon-size":18,"sensors-header-icon-color":"","explicit-zero":false,"sensors-source":"auto","storage-header-io-graph-color1":"rgba(29,172,214,1.0)","storage-header-percentage-icon-alert-threshold":0,"sensors-header-tooltip-sensor2":"\\"\\"","compact-mode-expanded-icon-custom":"","memory-header-graph-color2":"rgba(29,172,214,0.3)","processor-header-icon-alert-color":"rgba(235, 64, 52, 1)","processor-header-tooltip-percentage":true,"gpu-header-show":false,"network-update":1.5,"sensors-header-tooltip-sensor3":"\\"\\"","sensors-ignored-attribute-regex":"","memory-header-icon-custom":"","storage-header-tooltip-io":true,"sensors-header-tooltip-sensor4":"\\"\\"","storage-header-percentage":false,"sensors-temperature-unit":"celsius","storage-header-icon-alert-color":"rgba(235, 64, 52, 1)","storage-header-free-icon-alert-threshold":0,"memory-source-top-processes":"auto","storage-header-value-figures":3,"storage-header-io-bars-color1":"rgba(29,172,214,1.0)","storage-menu-arrow-color1":"rgba(29,172,214,1.0)","gpu-header-tooltip-activity-percentage":true,"network-header-icon-custom":"","processor-header-graph-width":30,"network-header-icon":true,"storage-menu-arrow-color2":"rgba(214,29,29,1.0)","sensors-header-sensor2-layout":"vertical","sensors-header-tooltip-sensor5":"\\"\\"","memory-header-bars-breakdown":true,"sensors-header-show":false,"sensors-header-tooltip":false,"storage-header-tooltip":true,"processor-header-bars-core":false,"storage-indicators-order":"\\"\\"","processor-menu-bars-breakdown":true,"storage-header-io-bars-color2":"rgba(214,29,29,1.0)","network-io-unit":"kB/s","storage-header-icon":true,"gpu-header-activity-graph-color1":"rgba(29,172,214,1.0)","memory-unit":"kB-KB","processor-menu-core-bars-breakdown":true,"sensors-header-sensor2-show":false,"network-header-tooltip":true,"storage-header-tooltip-free":true,"storage-header-bars-color1":"rgba(29,172,214,1.0)","theme-style":"dark","storage-source-storage-usage":"auto","network-header-io":false,"storage-header-tooltip-value":false,"storage-main":"[default]","memory-header-tooltip-percentage":true,"memory-indicators-order":"\\"\\"","memory-source-memory-usage":"auto","memory-header-graph-breakdown":false,"memory-header-tooltip-value":true,"memory-menu-graph-breakdown":true,"sensors-indicators-order":"\\"\\"","compact-mode-start-expanded":false,"startup-delay":2,"memory-header-percentage-icon-alert-threshold":0,"sensors-header-sensor1-show":false,"network-ignored-regex":"","storage-update":3,"memory-header-value":false,"memory-header-bars-color1":"rgba(29,172,214,1.0)","network-header-io-graph-color1":"rgba(29,172,214,1.0)","gpu-header-memory-bar":true,"memory-used":"total-free-buffers-cached","gpu-header-memory-graph-width":30,"gpu-header-memory-graph":false,"sensors-ignored-category-regex":"","headers-font-family":"","memory-header-icon":true,"memory-header-bars-color2":"rgba(29,172,214,0.3)","network-header-io-graph-color2":"rgba(214,29,29,1.0)","processor-gpu":true,"network-header-icon-color":"","storage-header-value":false,"gpu-header-icon-alert-color":"rgba(235, 64, 52, 1)","processor-header-icon":true,"headers-font-size":0,"network-header-io-figures":2,"network-header-show":true,"sensors-ignored-regex":"","network-header-io-bars-color1":"rgba(29,172,214,1.0)","processor-update":1.5,"network-source-wireless":"auto","processor-indicators-order":"\\"\\"","storage-header-icon-custom":"","gpu-header-activity-bar":true,"gpu-header-activity-bar-color1":"rgba(29,172,214,1.0)","shell-bar-position":"top","network-ignored":"\\"[]\\"","network-header-io-bars-color2":"rgba(214,29,29,1.0)","memory-header-icon-color":"","sensors-header-sensor1-digits":-1,"storage-header-io-layout":"vertical","memory-header-icon-size":18,"network-header-io-threshold":0,"storage-header-show":true,"sensors-header-tooltip-sensor4-digits":-1,"processor-header-percentage-icon-alert-threshold":0,"memory-header-tooltip":true,"headers-height-override":0,"memory-header-graph":false,"network-header-icon-size":18,"gpu-header-icon-color":"","memory-header-free-figures":3,"processor-header-bars-breakdown":true,"gpu-header-activity-graph":false,"storage-header-io-bars":false,"memory-header-icon-alert-color":"rgba(235, 64, 52, 1)","storage-header-free":false,"processor-header-icon-custom":"","gpu-header-memory-percentage":false,"processor-header-tooltip-percentage-core":false,"processor-source-cpu-cores-usage":"auto","processor-source-top-processes":"auto","processor-header-icon-color":"","sensors-header-tooltip-sensor5-name":"","gpu-header-activity-graph-width":30,"gpu-header-activity-percentage":false,"gpu-indicators-order":"\\"\\"","network-header-io-layout":"vertical","gpu-update":2,"gpu-header-memory-percentage-icon-alert-threshold":0,"processor-header-bars-color1":"rgba(29,172,214,1.0)","processor-header-show":true,"storage-header-graph":false,"memory-header-free-icon-alert-threshold":0,"storage-ignored-regex":"","storage-menu-device-color":"rgba(29,172,214,1.0)","storage-header-tooltip-percentage":true,"memory-header-free":false,"storage-source-top-processes":"auto"}}'
+queued-pref-category=''
+sensors-indicators-order='["icon","value"]'
+storage-indicators-order='["icon","bar","percentage","value","free","IO bar","IO graph","IO speed"]'
+storage-main='eui.8ce38e0404c6de45-part9'
+
+[org/gnome/shell/extensions/blur-my-shell]
+settings-version=2
+
+[org/gnome/shell/extensions/blur-my-shell/appfolder]
+brightness=0.59999999999999998
+sigma=30
+
+[org/gnome/shell/extensions/blur-my-shell/dash-to-dock]
+blur=true
+brightness=0.59999999999999998
+sigma=30
+static-blur=true
+style-dash-to-dock=0
+
+[org/gnome/shell/extensions/blur-my-shell/panel]
+brightness=0.59999999999999998
+sigma=30
+
+[org/gnome/shell/extensions/blur-my-shell/window-list]
+brightness=0.59999999999999998
+sigma=30
+
+[org/gnome/shell/extensions/burn-my-windows]
+active-profile='/home/parv/.config/burn-my-windows/profiles/1751875158004956.conf'
+last-extension-version=46
+last-prefs-version=46
+prefs-open-count=1
+
+[org/gnome/shell/extensions/caffeine]
+indicator-position-max=3
+user-enabled=true
+
+[org/gnome/shell/extensions/custom-window-controls]
+button-color=(0.0, 0.77999973297119141, 1.0, 1.0)
+button-layout=1
+control-button-style=0
+inner-border-thickness=0.5
+outer-border-thickness=0.5
+traffic-light-colors=true
+
+[org/gnome/shell/extensions/dash-to-dock]
+always-center-icons=true
+application-counter-overrides-notifications=true
+apply-custom-theme=false
+autohide=false
+autohide-in-fullscreen=false
+background-color='rgb(154,153,150)'
+background-opacity=0.34000000000000002
+click-action='focus-minimize-or-previews'
+custom-background-color=false
+custom-theme-shrink=true
+customize-alphas=true
+dash-max-icon-size=24
+disable-overview-on-startup=true
+dock-fixed=true
+dock-position='BOTTOM'
+extend-height=false
+height-fraction=1.0
+hide-tooltip=false
+hot-keys=false
+icon-size-fixed=true
+intellihide=true
+intellihide-mode='MAXIMIZED_WINDOWS'
+max-alpha=0.75
+min-alpha=0.40000000000000002
+multi-monitor=false
+preferred-monitor=-2
+preferred-monitor-by-connector='eDP-1'
+preview-size-scale=1.0
+running-indicator-style='DOTS'
+scroll-to-focused-application=true
+show-apps-always-in-the-edge=true
+show-apps-at-top=false
+show-icons-emblems=true
+show-icons-notifications-counter=true
+show-running=true
+show-show-apps-button=true
+transparency-mode='FIXED'
+
+[org/gnome/shell/extensions/dash-to-panel]
+animate-appicon-hover=true
+animate-appicon-hover-animation-extent={'RIPPLE': 4, 'PLANK': 4, 'SIMPLE': 1}
+animate-appicon-hover-animation-type='PLANK'
+appicon-margin=0
+dot-position='BOTTOM'
+extension-version=68
+global-border-radius=0
+hotkeys-overlay-combo='TEMPORARILY'
+panel-anchors='{"LGD-0x00000000":"MIDDLE"}'
+panel-element-positions='{}'
+panel-lengths='{"LGD-0x00000000":60}'
+panel-positions='{"LGD-0x00000000":"BOTTOM"}'
+panel-sizes='{"LGD-0x00000000":54}'
+prefs-opened=false
+primary-monitor='LGD-0x00000000'
+window-preview-title-position='TOP'
+
+[org/gnome/shell/extensions/dash2dock-lite]
+animation-bounce=0.75
+animation-magnify=0.29999999999999999
+animation-rise=0.25
+animation-spread=0.75
+apps-icon-front=false
+autohide-dash=false
+autohide-speed=0.5
+background-color=(0.0, 0.0, 0.0, 0.026666667312383652)
+blur-background=true
+blur-resolution=3
+border-color=(1.0, 1.0, 1.0, 0.15333333611488342)
+border-radius=3.5
+border-thickness=1
+calendar-icon=false
+clock-icon=false
+customize-label=false
+customize-topbar=false
+dock-padding=1.0
+downloads-icon=true
+edge-distance=0.50588235294117645
+favorites-only=false
+icon-effect=0
+icon-effect-color=(0.043333332985639572, 0.1666666716337204, 0.0, 0.20999999344348907)
+icon-size=0.0
+icon-spacing=0.0
+items-pullout-angle=0.5
+label-border-radius=0.0
+mounted-icon=false
+msg-to-ext=''
+open-app-animation=true
+panel-mode=false
+preferred-monitor=0
+pressure-sense=false
+pressure-sense-sensitivity=0.40000000000000002
+running-indicator-color=(1.0, 1.0, 1.0, 0.62000000476837158)
+running-indicator-style=1
+scroll-sensitivity=0.40000000000000002
+separator-thickness=0
+shrink-icons=true
+topbar-background-color=(1.0, 0.0, 0.0, 0.0)
+topbar-blur-background=false
+topbar-border-thickness=0
+topbar-foreground-color=(1.0, 0.87333333492279053, 0.87333333492279053, 1.0)
+trash-icon=true
+
+[org/gnome/shell/extensions/freon]
+hot-sensors=['__average__', '__max__']
+
+[org/gnome/shell/extensions/just-perfection]
+activities-button=true
+alt-tab-icon-size=0
+alt-tab-small-icon-size=0
+alt-tab-window-preview-size=0
+clock-menu-position=1
+clock-menu-position-offset=20
+dash-icon-size=0
+looking-glass-width=0
+notification-banner-position=2
+panel-icon-size=17
+panel-size=29
+startup-status=0
+support-notifier-showed-version=34
+support-notifier-type=0
+top-panel-position=0
+window-demands-attention-focus=true
+workspace-switcher-size=1
+
+[org/gnome/shell/extensions/openbar]
+autohg-bar=false
+bartype='Mainland'
+bgalpha=0.90000000000000002
+bgalpha2=0.0
+bguri='file:///home/parv/.config/background'
+candyalpha=0.0
+dark-bguri='file:///home/parv/.config/background'
+default-font='Sans 12'
+halpha=0.0
+height=17.0
+hpad=0.0
+import-export=false
+isalpha=0.0
+light-bguri='file:///home/parv/.config/background'
+monitor-height=1080
+monitor-width=1920
+pause-reload=false
+reloadstyle=true
+shalpha=0.0
+trigger-reload=true
+vpad=0.0
+
+[org/gnome/shell/extensions/quick-settings-tweaks]
+weather-enabled=true
+
+[org/gnome/shell/extensions/rounded-window-corners-reborn]
+border-width=1
+enable-preferences-entry=true
+focused-shadow={'verticalOffset': 18, 'horizontalOffset': 0, 'blurOffset': 36, 'spreadRadius': 13, 'opacity': 73}
+global-rounded-corner-settings={'padding': <{'left': uint32 5, 'right': 5, 'top': 5, 'bottom': 5}>, 'keepRoundedCorners': <{'maximized': true, 'fullscreen': true}>, 'borderRadius': <uint32 8>, 'smoothing': <0.0>, 'borderColor': <(1.0, 1.0, 1.0, 0.17333333194255829)>, 'enabled': <true>}
+settings-version=uint32 7
+skip-libadwaita-app=false
+tweak-kitty-terminal=true
+unfocused-shadow={'verticalOffset': 15, 'horizontalOffset': 0, 'blurOffset': 24, 'spreadRadius': 13, 'opacity': 65}
+
+[org/gnome/shell/extensions/search-light]
+animation-speed=100.0
+background-color=(0.0, 0.0, 0.0, 0.66666668653488159)
+blur-background=false
+blur-brightness=0.59999999999999998
+blur-sigma=30.0
+entry-font-size=1
+monitor-count=1
+preferred-monitor=0
+scale-height=0.10000000000000001
+scale-width=0.10000000000000001
+shortcut-search=['<Control>space']
+
+[org/gnome/shell/extensions/user-theme]
+name='MyColloid-Purple-Dark-Dracula'
+
+[org/gnome/shell/extensions/wiggle]
+magnify-duration=250
+unmagnify-delay=500
+unmagnify-duration=250
+
+[org/gnome/shell/keybindings]
+switch-to-application-3=@as []
+toggle-application-view=@as []
+
+[org/gnome/shell/weather]
+automatic-location=true
+locations=[<(uint32 2, <('Southern California Logistics Airport', 'KVCV', false, [(0.6038354359434176, -2.0487159612375643)], @a(dd) [])>)>]
+
+[org/gnome/shell/world-clocks]
+locations=[<(uint32 2, <('Thousand Oaks', 'KCMA', true, [(0.59719349820849066, -2.0783962450988165)], [(0.59638879670356615, -2.074107290448258)])>)>]
+
+[org/gnome/software]
+check-timestamp=int64 1759125307
+first-run=false
+flatpak-purge-timestamp=int64 1759116599
+
+[org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9]
+font='Monospace 12'
+use-system-font=false
+
+[org/gnome/tweaks]
+show-extensions-notice=false
+
+[org/gtk/gtk4/settings/color-chooser]
+custom-colors=[(0.0, 0.0, 0.0, 0.026666667312383652), (0.0, 0.0, 0.0, 0.056666668504476547), (0.0, 0.0, 0.0, 0.15999999642372131), (1.0, 0.0, 0.0, 0.60000002384185791), (1.0, 0.0, 0.0, 0.019999999552965164), (1.0, 1.0, 1.0, 0.019999999552965164), (1.0, 0.0, 0.0, 0.0), (1.0, 1.0, 1.0, 0.15333333611488342)]
+selected-color=(true, 0.0, 0.0, 0.0, 0.026666667312383652)
+
+[org/gtk/gtk4/settings/file-chooser]
+date-format='regular'
+location-mode='path-bar'
+show-hidden=true
+sidebar-width=140
+sort-column='name'
+sort-directories-first=false
+sort-order='ascending'
+type-format='category'
+view-type='list'
+window-size=(933, 845)
+
+[org/gtk/settings/color-chooser]
+custom-colors=[(0.32156862745098042, 0.15294117647058825, 1.0, 1.0), (1.0, 0.62352941176470589, 0.9882352941176471, 1.0)]
+selected-color=(true, 1.0, 1.0, 1.0, 1.0)
+
+[org/gtk/settings/file-chooser]
+date-format='regular'
+location-mode='path-bar'
+show-hidden=false
+show-size-column=true
+show-type-column=true
+sidebar-width=191
+sort-column='modified'
+sort-directories-first=false
+sort-order='descending'
+type-format='category'
+window-position=(488, 258)
+window-size=(945, 458)
+
+[org/nemo/desktop]
+show-desktop-icons=false
+
+[org/nemo/window-state]
+geometry='800x550+0+0'
+maximized=true
+sidebar-bookmark-breakpoint=5
+start-with-sidebar=true
